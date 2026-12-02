@@ -4,7 +4,7 @@ Tags: chat, chat widget, customer support, live chat, woocommerce
 Requires at least: 5.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.3
+Stable tag: 1.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -121,6 +121,9 @@ Yes. HubChat has an SDK for Android, iOS, Flutter and React Native. Conversation
 
 == Changelog ==
 
+= 1.2.4 =
+* Fix Some Bugs
+
 = 1.2.3 =
 * Updated plugin description, banner and screenshots.
 * External services section now covers the user data sent for logged-in users.
@@ -157,5 +160,5 @@ Yes. HubChat has an SDK for Android, iOS, Flutter and React Native. Conversation
 
 == Upgrade Notice ==
 
-= 1.2.2 =
+= 1.2.4 =
 Documentation, banner and screenshots only. No code changes.
