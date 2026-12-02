@@ -1,10 +1,12 @@
 === HubChat Live Chat ===
+Plugin Name: HubChat Live Chat
+Plugin URI: https://hubchat.ir
 Contributors: psdk1234
 Tags: chat, chat widget, customer support, live chat, woocommerce
 Requires at least: 5.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -119,7 +121,15 @@ Yes. HubChat has an SDK for Android, iOS, Flutter and React Native. Conversation
 3. The chat window opened by a visitor.
 4. The shared inbox in the HubChat panel: website chat, Telegram, Bale, Rubika and more in one place.
 
+== Links ==
+
+Website: https://hubchat.ir
+
 == Changelog ==
+
+= 1.2.5 =
+* Updated plugin description, banner and screenshots.
+* External services section now covers the user data sent for logged-in users.
 
 = 1.2.4 =
 * Fix Some Bugs
@@ -160,5 +170,5 @@ Yes. HubChat has an SDK for Android, iOS, Flutter and React Native. Conversation
 
 == Upgrade Notice ==
 
-= 1.2.4 =
+= 1.2.5 =
 Documentation, banner and screenshots only. No code changes.
