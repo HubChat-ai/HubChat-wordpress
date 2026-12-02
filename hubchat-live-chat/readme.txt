@@ -121,9 +121,12 @@ Yes. HubChat has an SDK for Android, iOS, Flutter and React Native. Conversation
 
 == Changelog ==
 
-= 1.2.2 =
+= 1.2.3 =
 * Updated plugin description, banner and screenshots.
 * External services section now covers the user data sent for logged-in users.
+
+= 1.2.2 =
+* Added banner and screenshots.
 
 = 1.2.1 =
 * Translations are provided through translate.wordpress.org.
