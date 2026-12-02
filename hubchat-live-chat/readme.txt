@@ -69,6 +69,9 @@ Yes. Use the `[hubchat_button text="Talk to us"]` shortcode, or link to `#hubcha
 
 == Changelog ==
 
+= 1.2.2 =
+* Added banner and screenshots.
+
 = 1.2.1 =
 * Translations are provided through translate.wordpress.org.
 * Corrected the plugin contributor list.
