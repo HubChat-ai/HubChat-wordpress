@@ -6,7 +6,7 @@ Tags: chat, chat widget, customer support, live chat, woocommerce
 Requires at least: 5.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -127,6 +127,10 @@ Website: https://hubchat.ir
 
 == Changelog ==
 
+= 1.2.6 =
+* Updated plugin description, banner and screenshots.
+* External services section now covers the user data sent for logged-in users.
+
 = 1.2.5 =
 * Updated plugin description, banner and screenshots.
 * External services section now covers the user data sent for logged-in users.
@@ -170,5 +174,5 @@ Website: https://hubchat.ir
 
 == Upgrade Notice ==
 
-= 1.2.5 =
+= 1.2.6 =
 Documentation, banner and screenshots only. No code changes.
