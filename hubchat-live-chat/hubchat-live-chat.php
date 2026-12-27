@@ -152,7 +152,6 @@ function hubchat_live_chat_render_settings()
         <h1><?php esc_html_e('HubChat Live Chat', 'hubchat-live-chat'); ?></h1>
         <p><?php esc_html_e('Copy the widget key from Channels > Website chat widget in your HubChat panel (the data-key value of the install code). You can also paste the whole install code here.', 'hubchat-live-chat'); ?></p>
         <p><?php esc_html_e('Color, text, icon, position and the other widget features are set in the HubChat panel and applied here automatically.', 'hubchat-live-chat'); ?></p>
-        <?php settings_errors(HUBCHAT_LIVE_CHAT_KEY_OPTION); ?>
         <form method="post" action="options.php">
             <?php settings_fields('hubchat_live_chat'); ?>
             <table class="form-table" role="presentation">
@@ -321,7 +320,8 @@ add_filter('script_loader_tag', function ($tag, $handle) {
         return $tag;
     }
 
-    return str_replace(' src=', ' data-key="'.esc_attr(hubchat_live_chat_key()).'" src=', $tag);
+    // $tag also holds the inline scripts, so only the script tag that has a src is changed.
+    return preg_replace('/(<script\b[^>]*?)(\ssrc=)/', '$1 data-key="'.esc_attr(hubchat_live_chat_key()).'"$2', $tag, 1);
 }, 10, 2);
 
 add_shortcode('hubchat_button', function ($attributes) {
