@@ -6,7 +6,7 @@ Tags: chat, chat widget, customer support, live chat, woocommerce
 Requires at least: 5.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.6
+Stable tag: 1.2.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,7 +73,7 @@ A HubChat account is required, and a free trial is available. Some features depe
 
 This plugin connects to the HubChat service (https://hubchat.ir) to show the chat widget. A HubChat account and a widget key are required.
 
-When the widget is enabled, every front-end page loads the script https://widget.hubchat.ir/widget.js. The script loads the widget settings and, when a visitor opens the chat, the chat window from widget.hubchat.ir. The messages and files a visitor sends, and the page address they chat from, are sent to HubChat so your team can answer them. No data is sent while the widget key is empty or the widget is disabled.
+When the widget is enabled, every front-end page loads the script https://widget.hubchat.ir/widget.js. The script loads the widget settings and, when a visitor opens the chat, the chat window from widget.hubchat.ir. The messages and files a visitor sends, and the page address they chat from, are sent to HubChat so your team can answer them. While the widget is on, HubChat also records the pages a visitor opens on your site and the site they came from. When a visitor sends a message, their IP address, device type and model, operating system, browser, screen size, language and time zone are sent too and shown to your team; the IP address and device details are erased 90 days after the last visit. No data is sent while the widget key is empty or the widget is disabled.
 
 For logged-in users and WooCommerce customers, the plugin also sends their name, email, phone, address, order count and total spent to HubChat, signed with your identity secret, so your team can see who they are talking to. Signing out clears that user's chat from the browser.
 
@@ -127,6 +127,11 @@ Website: https://hubchat.ir
 
 == Changelog ==
 
+= 1.2.7 =
+* The widget key is added only to the widget script tag, so other scripts stay untouched.
+* The "settings saved" notice is shown once.
+* External services section now covers the visitor's device details and IP address.
+
 = 1.2.6 =
 * Updated plugin description, banner and screenshots.
 * External services section now covers the user data sent for logged-in users.
@@ -173,6 +178,9 @@ Website: https://hubchat.ir
 * First release.
 
 == Upgrade Notice ==
+
+= 1.2.7 =
+Fixes a script tag conflict and a repeated notice in the settings page.
 
 = 1.2.6 =
 Documentation, banner and screenshots only. No code changes.
